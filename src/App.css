@@ -1,0 +1,923 @@
+/* ============================================
+   NAVIGATION MENU (Sidebar)
+   ============================================ */
+.nav-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: rgba(0, 0, 0, 0.4);
+  z-index: 1001;
+  opacity: 0;
+  visibility: hidden;
+  transition: all 0.3s ease;
+}
+
+.nav-overlay.open {
+  opacity: 1;
+  visibility: visible;
+}
+
+.nav-sidebar {
+  position: fixed;
+  top: 0;
+  right: -280px;
+  width: 280px;
+  height: 100%;
+  background-color: #6da7de;
+  z-index: 1002;
+  transition: right 0.3s ease;
+  padding: 60px 0 20px;
+  overflow-y: auto;
+}
+
+.nav-sidebar.open {
+  right: 0;
+}
+
+.nav-close {
+  position: absolute;
+  top: 10px;
+  right: 15px;
+  background: none;
+  border: none;
+  color: #fff;
+  font-size: 28px;
+  cursor: pointer;
+  padding: 5px;
+}
+
+.nav-sidebar ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.nav-sidebar li {
+  border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.nav-sidebar li a,
+.mobile-nav-link {
+  display: block;
+  padding: 14px 25px;
+  color: #fff;
+  font-size: 15px;
+  font-family: 'Open Sans', sans-serif;
+  text-decoration: none;
+  transition: background-color 0.2s;
+}
+
+.nav-sidebar li a:hover,
+.mobile-nav-link:hover {
+  background-color: rgba(255, 255, 255, 0.1);
+}
+
+.mobile-nav-link.active {
+  background-color: rgba(0, 0, 0, 0.15);
+}
+
+/* ============================================
+   SITE HEADER
+   ============================================ */
+.site-header {
+  padding: 22px 20px 0;
+  text-align: center;
+}
+
+.site-header-inner {
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.site-logos {
+  max-width: 798px;
+  width: 100%;
+  height: auto;
+}
+
+.site-title {
+  margin-top: 10px;
+  font-family: 'Coming Soon', cursive;
+  font-size: 60px;
+  font-weight: 400;
+  color: #74a5b0;
+  line-height: 1.25;
+}
+
+.site-title a {
+  color: #74a5b0;
+  text-decoration: none;
+}
+
+/* ============================================
+   TOP NAV BAR (Jimdo-like)
+   ============================================ */
+.topnav {
+  margin-top: 14px;
+  background-color: #6da7de;
+  padding: 16px 0;
+}
+
+.topnav-inner {
+  max-width: 980px;
+  margin: 0 auto;
+  padding: 0 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.topnav-hamburger {
+  display: none;
+  background: none;
+  border: none;
+  cursor: pointer;
+  flex-direction: column;
+  gap: 5px;
+  padding: 8px;
+  margin-right: 10px;
+}
+
+.topnav-hamburger span {
+  display: block;
+  width: 22px;
+  height: 2px;
+  background-color: #fff;
+}
+
+.topnav-links {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0;
+  background: rgba(0, 0, 0, 0.08);
+  padding: 0;
+}
+
+.topnav-link {
+  display: inline-block;
+  padding: 10px 16px;
+  font-family: 'Open Sans', sans-serif;
+  font-size: 14px;
+  color: #fff;
+  text-decoration: none;
+  border-right: 1px solid rgba(255, 255, 255, 0.25);
+  background: transparent;
+}
+
+.topnav-link:last-child {
+  border-right: none;
+}
+
+.topnav-link.active {
+  background-color: #5c5c5c;
+}
+
+.topnav-link:hover {
+  background-color: rgba(0, 0, 0, 0.12);
+}
+
+.page-shell {
+  max-width: 100%;
+  overflow-x: hidden;
+}
+
+/* ============================================
+   PAGES
+   ============================================ */
+.page {
+  max-width: 980px;
+  margin: 0 auto;
+  padding: 28px 20px 10px;
+}
+
+.page-title {
+  font-family: 'Coming Soon', cursive;
+  font-size: 34px;
+  font-weight: 400;
+  color: #f7b264;
+  text-align: center;
+  margin: 12px 0 22px;
+}
+
+/* ============================================
+   BODY TEXT / RICHTEXT
+   ============================================ */
+.body-text,
+.openings,
+.openings-note,
+.contact-form,
+.pdf-list,
+.richtext-pre {
+  font-family: 'Open Sans', sans-serif;
+  color: #2a333c;
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+.richtext-pre {
+  white-space: pre-line;
+}
+
+.section-heading-orange {
+  font-family: 'Coming Soon', cursive;
+  font-size: 32px;
+  font-weight: 400;
+  color: #f7b264;
+  text-align: center;
+  margin: 18px 0 12px;
+}
+
+.block-title {
+  font-family: 'Open Sans', sans-serif;
+  font-size: 14px;
+  font-weight: 700;
+  color: #2a333c;
+  margin-bottom: 10px;
+}
+
+.two-col {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 40px;
+  align-items: start;
+}
+
+.openings-group {
+  margin-bottom: 20px;
+}
+
+.openings-name {
+  font-weight: 700;
+  margin-bottom: 6px;
+}
+
+.openings-note p {
+  margin-bottom: 12px;
+}
+
+.ferienplan {
+  margin-top: 24px;
+}
+
+.ferienplan-item button[disabled] {
+  opacity: 0.7;
+  cursor: not-allowed;
+}
+
+.pdf-list {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.pdf-row {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+/* ============================================
+   CONTACT FORM
+   ============================================ */
+.contact-form {
+  max-width: 520px;
+}
+
+.field {
+  display: grid;
+  grid-template-columns: 120px 1fr;
+  gap: 14px;
+  align-items: center;
+  margin-bottom: 14px;
+}
+
+.label {
+  font-size: 13px;
+  color: #2a333c;
+}
+
+.req {
+  color: #d24a43;
+}
+
+.contact-form input,
+.contact-form textarea {
+  width: 100%;
+  border: 1px solid #c9d6e1;
+  padding: 10px 12px;
+  font-family: 'Open Sans', sans-serif;
+  font-size: 14px;
+  outline: none;
+}
+
+.contact-form textarea {
+  resize: vertical;
+}
+
+.send-btn {
+  background-color: #6da7de;
+  color: #fff;
+  border: none;
+  padding: 10px 18px;
+  font-weight: 600;
+  cursor: pointer;
+  font-family: 'Open Sans', sans-serif;
+}
+
+.send-btn:hover {
+  background-color: #5a94cb;
+}
+
+.form-actions {
+  display: flex;
+  justify-content: flex-start;
+  padding-left: 120px;
+}
+
+.form-hint {
+  margin-top: 18px;
+  font-family: 'Open Sans', sans-serif;
+  font-size: 12px;
+  color: #6b6b6b;
+}
+
+.social-links {
+  display: grid;
+  gap: 10px;
+  margin-bottom: 22px;
+}
+
+.social-pill {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 12px;
+  border: 1px solid #c9d6e1;
+  border-radius: 6px;
+  color: #2a333c;
+  text-decoration: none;
+  font-family: 'Open Sans', sans-serif;
+  background: #fff;
+}
+
+.social-pill:hover {
+  background: #f6f9fc;
+}
+
+.social-pill .icon {
+  display: inline-flex;
+  width: 34px;
+  height: 34px;
+  align-items: center;
+  justify-content: center;
+  border-radius: 6px;
+  background: #6da7de;
+  color: #fff;
+}
+
+.standorte-list {
+  margin-left: 16px;
+  list-style: disc;
+}
+
+/* ============================================
+   CAROUSEL
+   ============================================ */
+.carousel {
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.carousel-main {
+  position: relative;
+  background: #eee;
+  display: grid;
+  place-items: center;
+  overflow: hidden;
+  border: 1px solid rgba(0, 0, 0, 0.08);
+}
+
+.carousel-main img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  user-select: none;
+}
+
+.carousel-arrow {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  background: rgba(0, 0, 0, 0.25);
+  border: none;
+  color: #fff;
+  width: 42px;
+  height: 42px;
+  font-size: 28px;
+  cursor: pointer;
+  display: grid;
+  place-items: center;
+}
+
+.carousel-arrow.left {
+  left: 10px;
+}
+
+.carousel-arrow.right {
+  right: 10px;
+}
+
+.carousel-arrow:hover {
+  background: rgba(0, 0, 0, 0.35);
+}
+
+.carousel-thumbs {
+  display: flex;
+  justify-content: center;
+  gap: 6px;
+  flex-wrap: wrap;
+  padding: 10px 0 0;
+}
+
+.carousel-thumb {
+  border: 2px solid transparent;
+  background: none;
+  padding: 0;
+  cursor: pointer;
+  width: 28px;
+  height: 18px;
+  overflow: hidden;
+  opacity: 0.9;
+}
+
+.carousel-thumb img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.carousel-thumb.active {
+  border-color: #6da7de;
+  opacity: 1;
+}
+
+/* ============================================
+   TEAM
+   ============================================ */
+.team-section {
+  margin: 12px 0 34px;
+}
+
+.team-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 30px;
+  align-items: start;
+}
+
+.team-role {
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+.team-photo img {
+  width: 100%;
+  height: auto;
+  border: 1px solid rgba(0, 0, 0, 0.08);
+}
+
+/* ============================================
+   FRÜHE SPRACHBILDUNG (ZERTIFIKATE)
+   ============================================ */
+.cert-stack {
+  display: grid;
+  gap: 18px;
+  justify-items: center;
+}
+
+.cert-image {
+  width: 100%;
+  max-width: 780px;
+  height: auto;
+  border: 1px solid rgba(0, 0, 0, 0.08);
+  background: #fff;
+}
+
+/* ============================================
+   SUBTITLE / DAS KIND IM ZENTRUM
+   ============================================ */
+.subtitle-section {
+  text-align: center;
+  padding: 20px 20px 10px;
+}
+
+.subtitle-section h2 {
+  font-family: 'Coming Soon', cursive;
+  font-size: 34px;
+  font-weight: 400;
+  color: #f7b264;
+  margin-bottom: 0;
+}
+
+/* ============================================
+   ANGEBOT SECTION
+   ============================================ */
+.angebot-section {
+  text-align: center;
+  padding: 30px 20px 10px;
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.angebot-section p {
+  font-family: 'Coming Soon', cursive;
+  font-size: 18px;
+  color: #74a5b0;
+  line-height: 1.6;
+  margin-bottom: 2px;
+}
+
+.angebot-section p.bold {
+  font-weight: 700;
+}
+
+.angebot-section a {
+  color: #74a5b0;
+  text-decoration: none;
+}
+
+.angebot-section a:hover {
+  text-decoration: underline;
+}
+
+/* ============================================
+   PDF DOWNLOADS SECTION
+   ============================================ */
+.downloads-section {
+  display: flex;
+  justify-content: flex-start;
+  flex-wrap: wrap;
+  padding: 30px 40px;
+  gap: 20px;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.download-item {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  width: calc(33.33% - 14px);
+  min-width: 220px;
+}
+
+.download-item .download-info {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  margin-bottom: 10px;
+}
+
+.download-item .pdf-icon {
+  width: 48px;
+  height: auto;
+  flex-shrink: 0;
+}
+
+.download-item .pdf-details {
+  font-size: 13px;
+  color: #333;
+  line-height: 1.4;
+  font-family: 'Open Sans', sans-serif;
+}
+
+.download-item .pdf-details .pdf-title {
+  font-weight: 700;
+  display: block;
+  margin-bottom: 2px;
+}
+
+.download-item .pdf-details .pdf-filename {
+  display: block;
+  margin-bottom: 2px;
+}
+
+.download-item .pdf-details .pdf-type {
+  display: block;
+  color: #666;
+}
+
+.download-item .pdf-details .pdf-size {
+  display: block;
+  color: #666;
+}
+
+.download-btn {
+  display: inline-block;
+  background-color: #6da7de;
+  color: #fff;
+  padding: 10px 30px;
+  font-size: 14px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  border: none;
+  cursor: pointer;
+  text-decoration: none;
+  margin-top: 8px;
+  transition: background-color 0.2s;
+  font-family: 'Open Sans', sans-serif;
+}
+
+.download-btn:hover {
+  background-color: #5a94cb;
+}
+
+/* ============================================
+   IMAGE SECTIONS
+   ============================================ */
+.image-section {
+  text-align: center;
+  padding: 20px 20px;
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.image-section img.main-image {
+  max-width: 420px;
+  width: 100%;
+  height: auto;
+}
+
+.section-title {
+  font-family: 'Coming Soon', cursive;
+  font-size: 34px;
+  font-weight: 400;
+  color: #74a5b0;
+  text-align: center;
+  margin: 20px 0 15px;
+}
+
+.room-gallery {
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+  flex-wrap: wrap;
+  padding: 0 20px;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.room-gallery img {
+  width: 212px;
+  height: auto;
+  object-fit: cover;
+}
+
+.room-gallery.piccolo img {
+  width: 200px;
+  height: 200px;
+  object-fit: cover;
+  border: 3px solid #e8e8e8;
+}
+
+.piccolo-building {
+  text-align: center;
+  padding: 10px 20px 0;
+}
+
+.piccolo-building img {
+  max-width: 550px;
+  width: 100%;
+  height: auto;
+}
+
+/* ============================================
+   FOOTER
+   ============================================ */
+.footer {
+  background-color: #5c5c5c;
+  color: #fff;
+  padding: 40px 40px 20px;
+  margin-top: 40px;
+}
+
+.footer-content {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  flex-wrap: wrap;
+  max-width: 1000px;
+  margin: 0 auto;
+  gap: 30px;
+}
+
+.footer-contact {
+  flex: 1;
+  min-width: 200px;
+}
+
+.footer-contact h3 {
+  font-family: 'Nixie One', fantasy;
+  font-size: 25px;
+  font-weight: 400;
+  margin-bottom: 15px;
+  color: #fff;
+}
+
+.footer-contact p {
+  font-size: 14px;
+  line-height: 1.6;
+  margin-bottom: 2px;
+  font-family: 'Open Sans', sans-serif;
+}
+
+.footer-contact a {
+  color: #9cc0d4;
+  text-decoration: none;
+}
+
+.footer-contact a:hover {
+  text-decoration: underline;
+}
+
+.footer-logos {
+  display: flex;
+  align-items: center;
+  gap: 0;
+  flex-shrink: 0;
+}
+
+.footer-logos img {
+  height: 80px;
+  width: auto;
+}
+
+.footer-social {
+  display: flex;
+  gap: 10px;
+  align-items: flex-start;
+}
+
+.social-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 55px;
+  height: 55px;
+  background-color: #4a5568;
+  border-radius: 5px;
+  color: #fff;
+  font-size: 24px;
+  text-decoration: none;
+  transition: background-color 0.2s;
+}
+
+.social-icon:hover {
+  background-color: #5a6578;
+}
+
+.footer-bottom {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  max-width: 1000px;
+  margin: 30px auto 0;
+  padding-top: 10px;
+  font-size: 13px;
+  font-family: 'Open Sans', sans-serif;
+}
+
+.footer-bottom a {
+  color: #9cc0d4;
+  text-decoration: none;
+}
+
+.footer-bottom a:hover {
+  text-decoration: underline;
+}
+
+/* ============================================
+   SCROLL TO TOP BUTTON
+   ============================================ */
+.scroll-top-btn {
+  position: fixed;
+  bottom: 30px;
+  right: 30px;
+  width: 40px;
+  height: 40px;
+  background-color: rgba(100, 100, 100, 0.7);
+  border: none;
+  border-radius: 3px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 999;
+  transition: opacity 0.3s;
+  opacity: 0;
+  visibility: hidden;
+}
+
+.scroll-top-btn.visible {
+  opacity: 1;
+  visibility: visible;
+}
+
+.scroll-top-btn:hover {
+  background-color: rgba(80, 80, 80, 0.9);
+}
+
+.scroll-top-btn svg {
+  width: 18px;
+  height: 18px;
+  fill: #fff;
+}
+
+/* ============================================
+   RESPONSIVE
+   ============================================ */
+@media (max-width: 768px) {
+  .subtitle-section h2 {
+    font-size: 24px;
+  }
+
+  .site-title {
+    font-size: 36px;
+  }
+
+  .topnav-inner {
+    justify-content: flex-start;
+  }
+
+  .topnav-hamburger {
+    display: flex;
+  }
+
+  .topnav-links {
+    display: none;
+  }
+
+  .two-col {
+    grid-template-columns: 1fr;
+    gap: 22px;
+  }
+
+  .field {
+    grid-template-columns: 1fr;
+  }
+
+  .form-actions {
+    padding-left: 0;
+  }
+
+  .downloads-section {
+    flex-direction: column;
+    padding: 20px;
+  }
+
+  .download-item {
+    width: 100%;
+  }
+
+  .room-gallery img {
+    width: 150px;
+  }
+
+  .room-gallery.piccolo img {
+    width: 150px;
+    height: 150px;
+  }
+
+  .footer-content {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .section-title {
+    font-size: 24px;
+  }
+
+  .team-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 480px) {
+  .site-title {
+    font-size: 28px;
+  }
+
+  .room-gallery img {
+    width: 100px;
+  }
+
+  .room-gallery.piccolo img {
+    width: 100px;
+    height: 100px;
+  }
+}
